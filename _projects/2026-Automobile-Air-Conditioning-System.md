@@ -12,23 +12,23 @@ For MAE 2210, I redesigned an automobile air-conditioning system to use R-1234yf
 
 ## Part A: Operating pressures
 
-![Hand calculation of the R-1234yf operating pressures and pressure ratio](/assets/images/Part-A.png)
+![Hand calculation of the R-1234yf operating pressures and pressure ratio]({{ '/assets/images/Part-A.png' | relative_url }})
 
 ## Part B: Thermodynamic states
 
-![Hand calculation of the R-1234yf thermodynamic states](/assets/images/Part-B.png)
+![Hand calculation of the R-1234yf thermodynamic states]({{ '/assets/images/Part-B.png' | relative_url }})
 
-![Hand calculation of the R-1234yf thermodynamic states, continued](/assets/images/Part-B-II.png)
+![Hand calculation of the R-1234yf thermodynamic states, continued]({{ '/assets/images/Part-B-II.png' | relative_url }})
 
 ## Part C: System performance
 
-![Hand calculation of mass flow, compressor power, COP, condenser heat rejection and volume flow](/assets/images/Part-C.png)
+![Hand calculation of mass flow, compressor power, COP, condenser heat rejection and volume flow]({{ '/assets/images/Part-C.png' | relative_url }})
 
 ## Part D: Evaluating the conversion
 
-![Comparison of R-134a and R-1234yf results](/assets/images/Part-D.png)
+![Comparison of R-134a and R-1234yf results]({{ '/assets/images/Part-D.png' | relative_url }})
 
-![Evaluation of the conversion, continued](/assets/images/Part-D-II.png)
+![Evaluation of the conversion, continued]({{ '/assets/images/Part-D-II.png' | relative_url }})
 
-![Engineering discussion of the changes required](/assets/images/Part-D-III.png)
+![Engineering discussion of the changes required]({{ '/assets/images/Part-D-III.png' | relative_url }})
 
